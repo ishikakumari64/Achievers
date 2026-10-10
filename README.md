@@ -196,7 +196,7 @@ const firebaseConfig = {
 };
 ```
 
-## 📚 User Roles & Permissions
+## User Roles & Permissions
 
 ### Administrator
 - Full system access and control
